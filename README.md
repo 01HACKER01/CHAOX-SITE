@@ -1,21 +1,28 @@
 # CHAOX-SITE
 
 <img width="1902" height="925" alt="image" src="https://github.com/user-attachments/assets/375f527c-2983-45a9-9c4f-f6d690d4307e" />
+<img width="789" height="812" alt="image" src="https://github.com/user-attachments/assets/13b7c3ea-9be0-41cb-ba12-c65b4fd9a5fb" />
+<img width="749" height="221" alt="image" src="https://github.com/user-attachments/assets/4f1112aa-2ad1-4a6a-bfd5-d017012a79c7" />
+<img width="679" height="149" alt="image" src="https://github.com/user-attachments/assets/ef73a88c-b3ad-4625-9042-32c2e63e8098" />
 
 
 
 this is my personal site made by me with html, css and ai :embaressed 
 
-but this is what it is 
-i made it very simple its my first website which i tried to make it 
-and i m happy i was able to make it by myself mostly i needed the help of ai as i m new to coding so i m not that great i have attached my email insta and github to teh site u can gimmi feedback if u want that was all thannk you 
+### ai used:
+i used ai to make the website responsive for different screens and some lil help like how to center this adn that 
 
-also i will include more features in the future..
+### website
+i trried to update this from teh previous version but couldnt add more features but tried i will update it again in future by adding more features and all teh projects 
 
-i made this website because i learned teh html and css so i thought i should try my skills adn make somthing but i started with small adn i will make more but rn for starters i think its good.
+### trouble 
+the only thing which caused a lil more time was like adding all the things in center and all also adding the projects 
 
+### use this site
+u can download the images, index.html and style.css in a single folder than just run index.html also u can modify anything u want in ur website
 
-for now i will keep it like this but when i learn the html css adn javascript fully i will make it more premium looking and functional
+## main thing 
+click on teh chaox title in teh site for a surprise :hehehe:
 
 ## changes done are:
  before teh website didnt had any projects 
